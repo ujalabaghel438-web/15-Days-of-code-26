@@ -992,3 +992,64 @@ https://youtu.be/b3GccK5_KSQ
 - Successfully completed **Part 2 of the Vision CSE – 15 Days of Code Challenge** 🎉🚀
 
 ---
+
+## 🚀 Phase 3 — Web Development
+
+---
+
+## Day 01 — HTML Portfolio Website ✅
+
+### 📚 Topics Covered:
+- HTML document structure and basic tags
+- Semantic HTML elements
+- Headings, paragraphs, lists and hyperlinks
+- Images and HTML forms
+- Linking multiple HTML pages
+
+### 💻 Practical Implementation:
+- Created a basic multi-page personal portfolio website.
+- Added About Me, Education, Achievements and Contact sections.
+
+---
+
+## Day 02 — CSS Portfolio Website ✅
+
+### 📚 Topics Covered:
+- CSS selectors and properties
+- Typography and Google Fonts
+- Flexbox and CSS Grid
+- Margin, padding and positioning
+- Transitions, hover effects and animations
+- Responsive design and media queries
+
+### 💻 Practical Implementation:
+- Redesigned the portfolio with a modern UI.
+- Added responsive navigation and animated sections.
+- Implemented smooth scrolling and interactive effects.
+
+### ⚡ JavaScript:
+- Explored mobile navigation toggle.
+- Scroll progress indicator.
+- Reveal animations using Intersection Observer.
+- Active navigation highlighting.
+- Custom cursor glow effect.
+
+*Note: JavaScript functionality was implemented with AI assistance, as I have not studied JavaScript fundamentals yet.*
+
+---
+
+## Day 03 — CSS Animations & Loader ✅
+
+### 📚 Topics Covered:
+- CSS Flexbox practice
+- CSS positioning and transforms
+- Media queries
+- CSS transitions
+- CSS animations using `@keyframes`
+- Animation properties and timing functions
+
+### 💻 Practical Implementation:
+- Created a circular loading spinner using HTML and CSS.
+- Practiced rotation and continuous animation effects.
+
+---
