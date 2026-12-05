@@ -1053,3 +1053,21 @@ https://youtu.be/b3GccK5_KSQ
 - Practiced rotation and continuous animation effects.
 
 ---
+
+## Day 04 — Amazon UI Clone & LeetCode Contest ✅
+
+### 📚 Topics Covered:
+- HTML structure and CSS Flexbox
+- CSS styling, hover effects and dropdowns
+- Website navigation bar design
+
+### 💻 Practical Implementation:
+- Built an Amazon-inspired navigation bar using HTML and CSS.
+- Added logo, delivery location, search bar, language selector and account section.
+
+### 🏆 LeetCode Biweekly Contest 197:
+- Participated in the contest on 5 December 2026.
+- Solved 3 problems:
+  - Time Needed to Receive Candy
+  - Decrypt the Message
+  - Valid Prefix Sum Rearrangement
