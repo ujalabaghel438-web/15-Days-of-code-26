@@ -1,0 +1,244 @@
+
+/* //code for traffic light// */
+
+/* div{
+    height: 150px;
+    width: 150px;
+    background-color: rgb(18, 179, 32);
+    border: 2px dashed black;
+    background-image: url("codecheflogo.jpg");
+    background-size: cover;
+    position: fixed;
+    z-index: -1;
+    top:0px;
+    border-radius: 5%;
+    color: green;
+    right:0vh;
+} */
+ /*
+ h1{
+    text-align: center;
+    color: rgb(0, 0, 0);
+    font-family: 'Courier New', Courier, monospace;}
+
+ #traffic-light{
+    height: 300px;
+    width: 100px;
+    background-color: black;
+    border-radius: 10%;
+    border:2px solid RED;
+    MARGIN: auto;
+    margin-top: 50px;
+    padding: 10px;
+ }
+ #red{
+    height: 80px;
+    width: 80px;
+    background-color: red;
+    border-radius: 50%;
+    margin: auto;
+    margin-top: 10px;
+ }
+ #yellow{
+    height: 80px;
+    width: 80px;
+    background-color: yellow;
+    border-radius: 50%;
+    margin: auto;
+    margin-top: 10px;
+ }
+ #green{
+    height: 80px;
+    width: 80px;
+    background-color: green;
+    border-radius: 50%;
+    margin: auto;
+    margin-top: 10px;   
+ }
+    #pole{
+        height: 300px;
+        width: 20px;
+        background-color: black;
+        margin: auto;
+        margin-top: 0px;
+        border-radius: 5%;
+        border: 2px solid red;
+    }
+    #stand{
+        height: 20px;
+        width: 100px;
+        background-color: black;
+        margin: auto;
+        margin-top: 0px;
+        border-radius: 10%;
+        border: 2px solid red;
+    }
+    button{
+        height: 30px;
+        width: 100px;
+        background-color: black;
+        color: white;
+        border-radius: 10%;
+        margin-left: 43.5%;
+        border: 2px solid red;
+        margin-top: 20px;
+    }
+    body{
+        background-color: rgb(171, 155, 158);
+        background-image: url("traffic.webp");
+        background-size:cover;
+    } */
+
+/* code end for traffic light */
+
+/* body{
+    text-align: center;
+}
+
+div
+{
+    height:100px;
+    width:100px;
+    display:inline-block;
+    border: 2px solid black;
+    /* align-items: flex-start; */
+    /* align-content: flex-end; */
+/* } */
+/*
+#container{
+    
+    width: 400px;
+    height:300px;
+    display:flex;
+    flex-direction:row;
+    justify-content :space-around;
+    flex-wrap:wrap;
+}
+#box1{
+    background-color: red;
+}
+#box2{
+    background-color: yellow;
+    height: 130px;
+}   
+#box3{
+    background-color: green;
+}       
+#box4{
+    background-color: blue;
+}
+#box5{
+    background-color: orange;
+} */
+
+
+
+/* Practice set -5 */
+
+/* question-1 */
+/* a{
+    text-decoration:darkblue underline;
+    background-color: aqua;
+}
+ul{
+    border: 2px solid black;
+    height:50px;
+    display:flex;
+    justify-content: space-between;
+    flex-wrap:wrap;
+    align-items: center;
+    background-color: antiquewhite;
+} */
+
+/* question-2 */
+
+/* #box1{
+    display:flex;
+    background-color: red;
+    height:500px;
+    width:500px;
+    justify-content: center;
+    align-items: center;
+}
+#box2{
+    background-color: yellow;
+    height:250px;
+    width:250px;
+} */
+
+/* practice set 07 */
+/* div{
+    height:100px;
+    width: 700px;
+    background-color: antiquewhite;
+}
+@media(max-width : 300px)
+{
+    div{
+        background-color: green;
+    }
+}
+@media(max-width : 400px)and (min-width:300px)
+{
+    div{
+        background-color: pink;
+    }
+}
+@media(max-width : 600px)and (min-width:400px)
+{
+    div{
+        background-color:red;
+    }
+}
+
+@media(min-width : 600px)
+{
+    div{
+        background-color: blue;
+    }
+} */
+
+
+/* transition */
+/* 
+div{
+    height:100px;
+    width:100px;
+    background-color: green;
+    border: 2px solid black;
+}
+div:hover{
+    background-color:red;
+    color: blue;
+}
+div:active{
+    background-color: yellow;
+} */
+
+/* practice set 8 */
+
+div{
+    height:100px;
+    width:100px;
+    border: 2px solid black;
+    border-radius:50%;
+    border-top-width: 1px ;
+    border-right-color: 3px;
+    border-bottom-width: 5px;
+    border-left-width: 7px;
+    /* transform : rotate(360deg); */
+    animation-name: loader;
+    animation-iteration-count: infinite;
+    animation-timing-function:ease-in;
+    animation-duration: 2s;
+}
+
+    @keyframes loader {
+        from{
+            transform: rotate(300deg);
+        }
+        
+        to{
+        }
+    }
+
