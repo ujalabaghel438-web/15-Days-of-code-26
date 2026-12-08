@@ -1071,3 +1071,22 @@ https://youtu.be/b3GccK5_KSQ
   - Time Needed to Receive Candy
   - Decrypt the Message
   - Valid Prefix Sum Rearrangement
+
+### Day 05
+- Participated in LeetCode Weekly Contest 531.
+- Completed the css tutorial
+- Saved contest screenshots and progress.
+
+### Day 06
+- Learned HTML and CSS through a web development tutorial.
+- Built an Amazon homepage clone using HTML and CSS.
+- Practiced navbar, search bar, hero section, product cards and footer.
+- **Live Project:** [Amazon Clone Website](https://ujalabaghel438-web.github.io/htmlcss-project/)
+
+### Day 07
+- Solved LeetCode 2256 – Minimum Average Difference.
+- Practiced CodeChef's Signal Towers problem.
+- Continued learning Git and GitHub.
+
+---
+
