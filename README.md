@@ -6,22 +6,22 @@ This repository is part of the **15 Days of Code Challenge** organized by **Visi
 
 ## 📌 About the Challenge
 
-- **Duration:** 2 Phases × 15 Days  
-- **Goal:** Build the habit of coding every day  
-- **Objective:** Learn, practice, and document progress consistently  
+- **Duration:** 2 Phases × 15 Days
+- **Goal:** Build the habit of coding every day
+- **Objective:** Learn, practice, and document progress consistently
 
 ---
 
 ## ✅ How to Participate
 
-1. Fork this repository  
-2. Update your `README.md` in your fork  
+1. Fork this repository
+2. Update your `README.md` in your fork
 3. Document your daily progress by adding:
    - Topics you learned
    - Problem-solving practice
    - Screenshots of your work
    - Project or submission links
-4. Commit and push your updates daily  
+4. Commit and push your updates daily
 
 ---
 
@@ -32,6 +32,7 @@ This repository is part of the **15 Days of Code Challenge** organized by **Visi
 ## Day 1 — 15 May ✅
 
 ### 📚 Topics Covered:
+
 - Git & GitHub Basics
 - Introduction to Version Control
 - Basic Git Commands:
@@ -43,11 +44,13 @@ This repository is part of the **15 Days of Code Challenge** organized by **Visi
 ### 💻 Coding Practice:
 
 #### Codeforces
+
 **Odd Divisor**  
 Solution Link:  
 https://codeforces.com/contest/1475/problem/A
 
 #### LeetCode
+
 **1. Check If Array Is Good**  
 Solution Link:  
 https://leetcode.com/problems/check-if-array-is-good/submissions/2003487099/?envType=daily-question&envId=2026-05-14
@@ -59,11 +62,13 @@ https://leetcode.com/problems/rotate-array/submissions/2003916489/
 ### 🎥 Learning Resources:
 
 #### Git & GitHub
+
 https://www.youtube.com/watch?v=q8EevlEpQ2A
 
 #### C++ Learning
+
 Lecture 16: https://youtu.be/UdO2NeHB46c  
-Lecture 17: https://youtu.be/zOhUavxlzw4  
+Lecture 17: https://youtu.be/zOhUavxlzw4
 
 ---
 
@@ -146,7 +151,7 @@ Solution Link:
 https://leetcode.com/problems/number-of-steps-to-reduce-a-number-in-binary-representation-to-one/submissions/2006428761/?envType=daily-question&envId=2026-05-18
 
 **2. Maximum Ice Cream Bars**  
-Solution Link:  https://leetcode.com/problems/maximum-ice-cream-bars/submissions/2006640377/
+Solution Link: https://leetcode.com/problems/maximum-ice-cream-bars/submissions/2006640377/
 
 ---
 
@@ -194,7 +199,7 @@ Solution Link:
 https://leetcode.com/problems/minimum-absolute-distance-between-mirror-pairs/submissions/2007129528/?envType=daily-question&envId=2026-05-19
 
 **4. Rearrange Array Elements by Sign**  
-Solution Link: 
+Solution Link:
 https://leetcode.com/problems/rearrange-array-elements-by-sign/submissions/2007447125/
 
 ---
@@ -679,8 +684,8 @@ https://youtu.be/WyY2Af3k1xI
 
 ### 🏆 Milestones Achieved
 
-* Completed **200 Problems on LeetCode** 🚀
-* Achieved the **100 Days Badge on LeetCode** 🏅
+- Completed **200 Problems on LeetCode** 🚀
+- Achieved the **100 Days Badge on LeetCode** 🏅
 
 ---
 
@@ -1000,6 +1005,7 @@ https://youtu.be/b3GccK5_KSQ
 ## Day 01 — HTML Portfolio Website ✅
 
 ### 📚 Topics Covered:
+
 - HTML document structure and basic tags
 - Semantic HTML elements
 - Headings, paragraphs, lists and hyperlinks
@@ -1007,6 +1013,7 @@ https://youtu.be/b3GccK5_KSQ
 - Linking multiple HTML pages
 
 ### 💻 Practical Implementation:
+
 - Created a basic multi-page personal portfolio website.
 - Added About Me, Education, Achievements and Contact sections.
 
@@ -1015,6 +1022,7 @@ https://youtu.be/b3GccK5_KSQ
 ## Day 02 — CSS Portfolio Website ✅
 
 ### 📚 Topics Covered:
+
 - CSS selectors and properties
 - Typography and Google Fonts
 - Flexbox and CSS Grid
@@ -1023,24 +1031,27 @@ https://youtu.be/b3GccK5_KSQ
 - Responsive design and media queries
 
 ### 💻 Practical Implementation:
+
 - Redesigned the portfolio with a modern UI.
 - Added responsive navigation and animated sections.
 - Implemented smooth scrolling and interactive effects.
 
 ### ⚡ JavaScript:
+
 - Explored mobile navigation toggle.
 - Scroll progress indicator.
 - Reveal animations using Intersection Observer.
 - Active navigation highlighting.
 - Custom cursor glow effect.
 
-*Note: JavaScript functionality was implemented with AI assistance, as I have not studied JavaScript fundamentals yet.*
+_Note: JavaScript functionality was implemented with AI assistance, as I have not studied JavaScript fundamentals yet._
 
 ---
 
 ## Day 03 — CSS Animations & Loader ✅
 
 ### 📚 Topics Covered:
+
 - CSS Flexbox practice
 - CSS positioning and transforms
 - Media queries
@@ -1049,6 +1060,7 @@ https://youtu.be/b3GccK5_KSQ
 - Animation properties and timing functions
 
 ### 💻 Practical Implementation:
+
 - Created a circular loading spinner using HTML and CSS.
 - Practiced rotation and continuous animation effects.
 
@@ -1057,15 +1069,18 @@ https://youtu.be/b3GccK5_KSQ
 ## Day 04 — Amazon UI Clone & LeetCode Contest ✅
 
 ### 📚 Topics Covered:
+
 - HTML structure and CSS Flexbox
 - CSS styling, hover effects and dropdowns
 - Website navigation bar design
 
 ### 💻 Practical Implementation:
+
 - Built an Amazon-inspired navigation bar using HTML and CSS.
 - Added logo, delivery location, search bar, language selector and account section.
 
 ### 🏆 LeetCode Biweekly Contest 197:
+
 - Participated in the contest on 5 December 2026.
 - Solved 3 problems:
   - Time Needed to Receive Candy
@@ -1073,20 +1088,114 @@ https://youtu.be/b3GccK5_KSQ
   - Valid Prefix Sum Rearrangement
 
 ### Day 05
+
 - Participated in LeetCode Weekly Contest 531.
 - Completed the css tutorial
 - Saved contest screenshots and progress.
 
 ### Day 06
+
 - Learned HTML and CSS through a web development tutorial.
 - Built an Amazon homepage clone using HTML and CSS.
 - Practiced navbar, search bar, hero section, product cards and footer.
 - **Live Project:** [Amazon Clone Website](https://ujalabaghel438-web.github.io/htmlcss-project/)
 
 ### Day 07
+
 - Solved LeetCode 2256 – Minimum Average Difference.
 - Practiced CodeChef's Signal Towers problem.
 - Continued learning Git and GitHub.
 
 ---
 
+### Day 08 — JavaScript Fundamentals & Competitive Programming
+
+### 📚 JavaScript Learning (Chai aur Code)
+
+Started learning JavaScript through the **Chai aur JavaScript Hindi** playlist.
+
+**Topics Covered:**
+
+- Introduction to JavaScript
+- Setting up the JavaScript development environment locally
+- Running JavaScript using VS Code
+- Saving and managing JavaScript projects on GitHub
+- Understanding `let`, `const` and `var`
+- Variable declaration, initialization and reassignment
+
+### 💻 Practical Implementation:
+
+- Set up a local JavaScript development environment.
+- Created and executed the first JavaScript file.
+- Practiced output using `console.log()`.
+- Explored GitHub repository setup and project management.
+
+### 🎥 Learning Resources:
+
+**Chai aur JavaScript — Hindi Playlist**
+
+1. [JavaScript for Beginners](https://www.youtube.com/watch?v=Hr5iLG7sUa0)
+2. Setting Up Environment in Local Machine
+3. Save and Work on GitHub for JavaScript
+4. Let, Const and Var
+
+### 🏆 CodeChef Starters 268 (Rated Contest)
+
+Participated in CodeChef Starters 268.
+
+**Problems Solved:**
+
+1. Traffic Light
+2. Museum Tickets
+3. Marble Collection
+4. Cake Queue
+
+**Additional Practice:**
+
+- Increasing Max
+- Explosives
+
+---
+
+## Day 09 — 10 December 2026 ✅
+
+### 💻 Coding Practice
+
+#### LeetCode
+
+1. [Running Sum of 1D Array](https://leetcode.com/problems/running-sum-of-1d-array/)
+2. [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/)
+3. [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/)
+4. [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/)
+5. [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/)
+6. [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/)
+7. [Lemonade Change](https://leetcode.com/problems/lemonade-change/)
+
+#### CodeChef
+
+1. [Signal Towers](https://www.codechef.com/problems/SIGTOW)
+2. [Cake Queue](https://www.codechef.com/problems/CAKEQUEUE)
+
+---
+
+## Day 10 — 11 December 2026 ✅
+
+### 💻 Coding Practice
+
+#### LeetCode
+
+1. [Capacity To Ship Packages Within D Days](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/)
+
+- Practiced Binary Search on Answer.
+- Implemented a helper function to check the number of days required for shipping.
+- Improved understanding of search-space optimization.
+
+---
+
+### 🎯 Learning Focus
+
+- Arrays and Prefix Sum
+- Hash Maps
+- Binary Search
+- STL Binary Search (`lower_bound`, `upper_bound`)
+- Problem-solving and complexity optimization
