@@ -1180,22 +1180,76 @@ Participated in CodeChef Starters 268.
 
 ## Day 10 — 11 December 2026 ✅
 
+### 📚 Topics Covered:
+
+- Binary Search on Answer
+- Feasibility checking using a helper function
+- Optimizing solutions using binary search
+
+### 💻 Coding Practice:
+
+#### LeetCode
+
+**1. Capacity To Ship Packages Within D Days**
+
+- Implemented Binary Search on Answer.
+- Used a helper function to calculate the required shipping days for a given capacity.
+- **Status:** Accepted (90/90 test cases)
+- Runtime: 15 ms
+- Memory: 35.10 MB
+
+**Solution Link:**  
+[Capacity To Ship Packages Within D Days](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/submissions/2214713951/)
+
+#### Codeforces
+
+- Participated in **Codeforces Round 1140 (Div. 3)**.
+- Practiced problems from the contest.
+- Successfully submitted **Problem D — Big Jumps**.
+
+**Accepted Submission:**  
+[Big Jumps — View Codeforces Submission](https://codeforces.com/submission/401853582)
+
+### 🏆 LeetCode Milestones:
+
+- Reached **351 solved problems**.
+- Contest Rating: **1594**
+- Earned the **200 Days Badge 2026** 🏅
+
+---
+
+## Day 11 — 12 December 2026 ✅
+
+### 📚 JavaScript Learning — Chai aur Code
+
+Completed Videos 5–8:
+
+- Datatypes and ECMAScript Standards
+- Datatype Conversion
+- String to Number Conversion
+- Comparison of Datatypes
+
 ### 💻 Coding Practice
 
 #### LeetCode
 
-1. [Capacity To Ship Packages Within D Days](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/)
+**Maximum Product of Three Elements After One Replacement**
 
-- Practiced Binary Search on Answer.
-- Implemented a helper function to check the number of days required for shipping.
-- Improved understanding of search-space optimization.
+- Solved the LeetCode Daily Question.
+- **Status:** Accepted (821/821 test cases)
+- Runtime: 0 ms (Beats 100%)
+- Memory: 124.44 MB
+
+#### Codeforces
+
+**Codeforces Round 1140 (Div. 3)**
+
+- Solved Problem D — Big Jumps.
+- Got an Accepted verdict after debugging a Wrong Answer on test 8.
+
+### 🚀 Progress
+
+- Continued learning JavaScript fundamentals.
+- Practiced problem-solving on both LeetCode and Codeforces.
 
 ---
-
-### 🎯 Learning Focus
-
-- Arrays and Prefix Sum
-- Hash Maps
-- Binary Search
-- STL Binary Search (`lower_bound`, `upper_bound`)
-- Problem-solving and complexity optimization
