@@ -1253,3 +1253,37 @@ Completed Videos 5–8:
 - Practiced problem-solving on both LeetCode and Codeforces.
 
 ---
+
+Day 12 — 13 December 2026 ✅
+Progress
+Completed 15 LeetCode problems today, covering Bit Manipulation, Arrays, Strings, Hash Maps, and SQL.
+Problems Solved
+
+# Problem Topic Link
+
+1 Replace All Digits with Characters Strings LeetCode
+2 Longest Subsequence With Prime Differences I Dynamic Programming / Number Theory LeetCode
+3 Count Pairs With Equal Digit Sum and Index Gap Hash Map / Arrays LeetCode
+4 Duplicate Emails SQL / GROUP BY / HAVING LeetCode
+5 Second Highest Salary SQL / DISTINCT / ORDER BY LeetCode
+6 Number of 1 Bits Bit Manipulation LeetCode
+7 Power of Two Bit Manipulation LeetCode
+8 Counting Bits Bit Manipulation / Dynamic Programming LeetCode
+9 Single Number Bit Manipulation / XOR LeetCode
+10 Maximum Product of Word Lengths Bitmasking / Strings LeetCode
+11 Find the Difference Strings / XOR LeetCode
+12 Number Complement Bit Manipulation LeetCode
+13 Missing Number Arrays / XOR LeetCode
+14 Single Number III Bit Manipulation / XOR LeetCode
+15 Bitwise AND of Numbers Range Bit Manipulation LeetCode
+
+Concepts Practiced
+
+- Used XOR to solve array and string problems efficiently.
+- Practiced bitwise operations such as AND, OR, shifts, and bit counting.
+- Applied bitmasks to represent character sets.
+- Used hash maps to group and count elements.
+- Practiced SQL aggregation with GROUP BY and filtering with HAVING.
+- Used DISTINCT, sorting, and LIMIT with OFFSET in SQL.
+  Learning Outcome
+  Strengthened problem-solving skills in bit manipulation and XOR-based techniques, while also getting more practice with SQL queries and aggregation.
