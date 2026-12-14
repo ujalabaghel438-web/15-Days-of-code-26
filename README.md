@@ -894,7 +894,6 @@ LeetCode
 - Practiced bitwise operations such as AND, OR, shifts and bit counting.
 - Applied bitmasks to represent character sets.
 - Used hash maps to group and count elements.
-<<<<<<< HEAD
 - Practiced SQL aggregation with `GROUP BY` and filtering with `HAVING`.
 - Used `DISTINCT`, sorting and `LIMIT` with `OFFSET`.
 
@@ -902,9 +901,3 @@ LeetCode
 
 Strengthened problem-solving skills in bit manipulation and XOR-based techniques, while gaining more practice with hash maps, strings, arrays and SQL queries involving aggregation and filtering.
 
-=======
-- Practiced SQL aggregation with GROUP BY and filtering with HAVING.
-- Used DISTINCT, sorting and LIMIT with OFFSET.
-🎯 Learning Outcome
-Strengthened problem-solving skills in bit manipulation and XOR-based techniques, while gaining more practice with hash maps, strings, arrays and SQL queries involving aggregation and filtering.
->>>>>>> 884217aa131487c61b17ad0ef62ad952c0286740
